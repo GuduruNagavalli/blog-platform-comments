@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Post</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <div class="brand-mark">BP</div>
+        <div>
+          <h1>Blog Platform</h1>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container detail-layout">
+    <a href="/" class="post-link">← Back to all posts</a>
+    <section class="detail-grid">
+      <article class="card detail-main">
+        <div class="post-meta">
+          <span id="post-author"></span>
+          <span id="post-date"></span>
+        </div>
+        <h2 id="post-title"></h2>
+        <div id="post-content" class="post-content"></div>
+      </article>
+
+      <aside class="card comments-pane">
+        <h3>Comments</h3>
+        <p class="muted">Join the discussion by adding your comment.</p>
+
+        <form id="comment-form" class="form-grid" style="margin-top:1rem;">
+          <div>
+            <label for="comment-content">Add a comment</label>
+            <textarea id="comment-content" placeholder="Share your thoughts..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Post Comment</button>
+        </form>
+
+        <div id="comment-message"></div>
+        <div id="comments-list" class="comments-list"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="post.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <div class="brand-mark">BP</div>
+        <div>
+          <h1>Blog Platform</h1>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="badge">JWT Auth</span>
+            <span class="badge">MongoDB Atlas</span>
+            <span class="badge">Comments</span>
+          </div>
+          <h2>Write, publish, and discuss.</h2>
+          <p>
+            A secure blogging platform with user accounts, post ownership, rich comment threads,
+            and a polished dashboard ready to deploy.
+          </p>
+        </div>
+
+        <aside class="auth-panel card">
+          <div class="auth-tabs">
+            <button class="active" data-tab="login">Login</button>
+            <button data-tab="register">Register</button>
+          </div>
+
+          <form id="login-form" class="form-grid">
+            <div>
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" placeholder="Enter password" required />
+            </div>
+            <button class="btn" type="submit">Sign In</button>
+          </form>
+
+          <form id="register-form" class="form-grid" hidden>
+            <div>
+              <label for="register-username">Username</label>
+              <input type="text" id="register-username" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="register-email">Email</label>
+              <input type="email" id="register-email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="register-password">Password</label>
+              <input type="password" id="register-password" placeholder="At least 6 characters" required />
+            </div>
+            <button class="btn" type="submit">Create Account</button>
+          </form>
+
+          <div id="auth-message"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-header">
+      <div>
+        <h3>Latest blog posts</h3>
+        <p>Explore community stories and join the discussion.</p>
+      </div>
+    </section>
+
+    <section id="posts-container" class="posts-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
